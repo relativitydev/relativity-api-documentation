@@ -2,7 +2,7 @@
 
 >**Check out Relativity.Transfer.SDK ([NuGet](https://www.nuget.org/packages/Relativity.Transfer.SDK/)), a successor of this library. It works with all types of fileshares, it's faster and simpler in use!**
 >
-> Since it is going to be **a breaking change** you will need to **update your code** and integrate with the **Relativity.Transfer.SDK**, version 1.0.0+
+> Since it is going to be **a breaking change** you will need to **update your code** and integrate with the **Relativity.Transfer.SDK**, version 4.2.2+
 >
 > On December 5th, 2022 we have released the first version (1.0.3) including:
 > * Upload a single file or a directory to the RelativityOne fileshare 
