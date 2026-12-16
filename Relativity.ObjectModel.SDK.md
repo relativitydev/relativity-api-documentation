@@ -4,6 +4,26 @@
 
 This package contains interfaces for interacting with Relativity's Object Model APIs via .NET.
 
+## 1.8.0
+
+### Release Notes
+
+- Added GUID based endpoints for Field Manager Read, Update, and Delete
+- Added GUID based endpoints for Object Type Manager Read, Update, and Delete
+- Added GUID based endpoint for Choice Manager Read
+
+### Supported Relativity Version Range
+
+Lowest Version | Highest Version
+--- | ---
+26.6.51.0 | Latest
+
+### Supported RAP Version Range
+
+Lowest Version | Highest Version
+--- | ---
+1.9.0.1 | Latest
+
 ## 1.4.2
 
 ### Release Notes
